@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>홍길동 | Developer Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav">
+    <a href="#home" class="logo">&lt;dev/&gt;</a>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">👋 안녕하세요, 저는</p>
+      <h1>홍길동<span class="accent">.</span></h1>
+      <h2 class="hero-role">Full-Stack Developer</h2>
+      <p class="hero-desc">
+        사용자에게 가치를 전하는 제품을 만드는 것을 좋아하는 개발자입니다.<br />
+        깔끔한 코드와 좋은 사용자 경험을 추구합니다.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+        <a href="#contact" class="btn btn-ghost">연락하기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h3 class="section-title"><span class="num">01.</span> About Me</h3>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          웹 프론트엔드부터 백엔드 API 설계까지 폭넓게 다루는 개발자입니다.
+          새로운 기술을 배우는 것을 즐기며, 문제를 단순하고 우아하게 해결하는 데
+          관심이 많습니다.
+        </p>
+        <p>
+          현재는 React와 Node.js 기반의 서비스를 개발하고 있으며,
+          개발자 경험(DX)과 성능 최적화에 특히 신경 쓰고 있습니다.
+        </p>
+        <ul class="about-list">
+          <li>📍 Seoul, South Korea</li>
+          <li>💼 3+ 년의 개발 경험</li>
+          <li>🎓 컴퓨터공학 전공</li>
+        </ul>
+      </div>
+      <div class="about-card">
+        <div class="avatar">HG</div>
+        <p class="about-card-name">홍길동</p>
+        <p class="about-card-role">Software Engineer</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <h3 class="section-title"><span class="num">02.</span> Skills</h3>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h4>Frontend</h4>
+        <ul>
+          <li>JavaScript / TypeScript</li>
+          <li>React / Next.js</li>
+          <li>HTML5 / CSS3</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h4>Backend</h4>
+        <ul>
+          <li>Node.js / Express</li>
+          <li>Python / FastAPI</li>
+          <li>REST / GraphQL</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h4>Database</h4>
+        <ul>
+          <li>PostgreSQL</li>
+          <li>MongoDB</li>
+          <li>Redis</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h4>Tools</h4>
+        <ul>
+          <li>Git / GitHub</li>
+          <li>Docker</li>
+          <li>AWS</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <h3 class="section-title"><span class="num">03.</span> Projects</h3>
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-top">
+          <span class="folder">📁</span>
+          <div class="project-links">
+            <a href="#" aria-label="GitHub">GitHub</a>
+            <a href="#" aria-label="Live">Live</a>
+          </div>
+        </div>
+        <h4>Task Manager</h4>
+        <p>실시간 협업이 가능한 칸반 보드 기반의 일정 관리 웹 애플리케이션.</p>
+        <ul class="tags">
+          <li>React</li><li>Node.js</li><li>Socket.IO</li>
+        </ul>
+      </article>
+      <article class="project-card">
+        <div class="project-top">
+          <span class="folder">📁</span>
+          <div class="project-links">
+            <a href="#" aria-label="GitHub">GitHub</a>
+            <a href="#" aria-label="Live">Live</a>
+          </div>
+        </div>
+        <h4>E-Commerce API</h4>
+        <p>결제, 재고 관리, 주문 처리를 지원하는 확장 가능한 커머스 백엔드.</p>
+        <ul class="tags">
+          <li>FastAPI</li><li>PostgreSQL</li><li>Docker</li>
+        </ul>
+      </article>
+      <article class="project-card">
+        <div class="project-top">
+          <span class="folder">📁</span>
+          <div class="project-links">
+            <a href="#" aria-label="GitHub">GitHub</a>
+            <a href="#" aria-label="Live">Live</a>
+          </div>
+        </div>
+        <h4>Portfolio Site</h4>
+        <p>반응형 디자인과 다크 테마를 적용한 개인 포트폴리오 사이트.</p>
+        <ul class="tags">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section contact">
+    <h3 class="section-title"><span class="num">04.</span> Get In Touch</h3>
+    <p class="contact-desc">
+      새로운 기회나 협업 제안은 언제나 환영입니다.<br />
+      편하게 연락 주세요!
+    </p>
+    <a href="mailto:hello@example.com" class="btn btn-primary">이메일 보내기</a>
+    <div class="socials">
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Blog</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 홍길동. Built with HTML &amp; CSS.</p>
+  </footer>
+</body>
+</html>
